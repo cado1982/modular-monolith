@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="../ModularMonolith.ServiceDefaults\ModularMonolith.ServiceDefaults.csproj" />
+    <ProjectReference Include="../ModularMonolith.Quality.Api\ModularMonolith.Quality.Api.csproj" />
+    <ProjectReference Include="../ModularMonolith.Integration.Api\ModularMonolith.Integration.Api.csproj" />
+  </ItemGroup>
+
+</Project>

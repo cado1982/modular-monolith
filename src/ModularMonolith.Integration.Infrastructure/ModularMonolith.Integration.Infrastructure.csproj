@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Marten" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../ModularMonolith.Core.Marten\ModularMonolith.Core.Marten.csproj" />
+    <ProjectReference Include="../ModularMonolith.Integration.Application\ModularMonolith.Integration.Application.csproj" />
+  </ItemGroup>
+
+</Project>

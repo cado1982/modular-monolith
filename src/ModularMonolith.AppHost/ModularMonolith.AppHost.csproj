@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Api\ModularMonolith.Host\ModularMonolith.Host.csproj" />
+    <ProjectReference Include="../ModularMonolith.Host\ModularMonolith.Host.csproj" />
   </ItemGroup>
 
 </Project>

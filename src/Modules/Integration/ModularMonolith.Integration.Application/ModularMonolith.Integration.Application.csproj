@@ -1,8 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-
-  <ItemGroup>
-    <ProjectReference Include="..\..\..\..\ModularMonolith.Integration.Contracts\ModularMonolith.Integration.Contracts.csproj" />
-    <ProjectReference Include="..\ModularMonolith.Integration.Domain\ModularMonolith.Integration.Domain.csproj" />
-  </ItemGroup>
-
-</Project>
