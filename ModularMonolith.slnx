@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/Aspire/">
+    <Project Path="src/Aspire/ModularMonolith.AppHost/ModularMonolith.AppHost.csproj" />
+    <Project Path="src/Aspire/ModularMonolith.ServiceDefaults/ModularMonolith.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="ModularMonolith.Core.Marten/ModularMonolith.Core.Marten.csproj" />
+    <Project Path="ModularMonolith.Core/ModularMonolith.Core.csproj" />
+  </Folder>
+  <Folder Name="/Host/">
+    <Project Path="src/Api/ModularMonolith.Host/ModularMonolith.Host.csproj" />
+  </Folder>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Integration/">
+    <Project Path="src/Modules/Integration/ModularMonolith.Integration.Domain/ModularMonolith.Integration.Domain.csproj" />
+    <Project Path="src/Modules/Integration/ModularMonolith.Integration.Application/ModularMonolith.Integration.Application.csproj" />
+    <Project Path="src/Modules/Integration/ModularMonolith.Integration.Infrastructure/ModularMonolith.Integration.Infrastructure.csproj" />
+    <Project Path="ModularMonolith.Integration.Contracts/ModularMonolith.Integration.Contracts.csproj" />
+    <Project Path="src/Modules/Integration/ModularMonolith.Integration.Api/ModularMonolith.Integration.Api.csproj" />
+  </Folder>
+  <Folder Name="/Modules/Quality/">
+    <Project Path="src/Modules/Quality/ModularMonolith.Quality.Domain/ModularMonolith.Quality.Domain.csproj" />
+    <Project Path="src/Modules/Quality/ModularMonolith.Quality.Application/ModularMonolith.Quality.Application.csproj" />
+    <Project Path="src/Modules/Quality/ModularMonolith.Quality.Infrastructure/ModularMonolith.Quality.Infrastructure.csproj" />
+    <Project Path="ModularMonolith.Quality.Contracts/ModularMonolith.Quality.Contracts.csproj" />
+    <Project Path="src/Modules/Quality/ModularMonolith.Quality.Api/ModularMonolith.Quality.Api.csproj" />
+  </Folder>
+  <Folder Name="/_SolutionItems/">
+    <File Path=".gitignore" />
+    <File Path="CLAUDE.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+</Solution>

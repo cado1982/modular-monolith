@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\ModularMonolith.Core\ModularMonolith.Core.csproj" />
+    <ProjectReference Include="..\ModularMonolith.Integration.Application\ModularMonolith.Integration.Application.csproj" />
+    <ProjectReference Include="..\ModularMonolith.Integration.Infrastructure\ModularMonolith.Integration.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

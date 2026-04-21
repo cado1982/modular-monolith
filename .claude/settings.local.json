@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet --version)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet package *)",
+      "Bash(mv /c/git/modular-monolith/src/Api/ModularMonolith.Api /c/git/modular-monolith/src/Api/ModularMonolith.Host)",
+      "Bash(mv /c/git/modular-monolith/src/Api/ModularMonolith.Host/ModularMonolith.Api.csproj /c/git/modular-monolith/src/Api/ModularMonolith.Host/ModularMonolith.Host.csproj)",
+      "Bash(xargs grep:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}
